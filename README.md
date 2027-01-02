@@ -1,6 +1,6 @@
-### Welcome to kaelninehq's corner of GitHub 👋
+### Welcome to Bimo Utama's corner of GitHub 👋
 
-Making software that is fast, simple, and pleasant to use — one commit at a time. Based in Penimbung Barat.
+Making software that is fast, simple, and pleasant to use — one commit at a time. Based in Penimbung Barat, Indonesia.
 
 <table>
   <tr>
@@ -12,10 +12,10 @@ Making software that is fast, simple, and pleasant to use — one commit at a ti
         <li>🚀 Interested in web performance and accessible interfaces</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Swift-f472b6?style=for-the-badge&logo=swift&logoColor=white" alt="Swift" />
-        <img src="https://img.shields.io/badge/SwiftUI-f472b6?style=for-the-badge&logoColor=white" alt="SwiftUI" />
-        <img src="https://img.shields.io/badge/Combine-f472b6?style=for-the-badge&logoColor=white" alt="Combine" />
-        <img src="https://img.shields.io/badge/SwiftPM-f472b6?style=for-the-badge&logoColor=white" alt="SwiftPM" />
+        <img src="https://img.shields.io/badge/Swift-6885d7?style=for-the-badge&logo=swift&logoColor=white" alt="Swift" />
+        <img src="https://img.shields.io/badge/SwiftUI-6885d7?style=for-the-badge&logoColor=white" alt="SwiftUI" />
+        <img src="https://img.shields.io/badge/Combine-6885d7?style=for-the-badge&logoColor=white" alt="Combine" />
+        <img src="https://img.shields.io/badge/SwiftPM-6885d7?style=for-the-badge&logoColor=white" alt="SwiftPM" />
       </p>
     </td>
     <td width="45%" valign="top">
@@ -35,7 +35,7 @@ Making software that is fast, simple, and pleasant to use — one commit at a ti
 
 <p align="left">
   <img src="https://img.shields.io/github/followers/kaelninehq?label=Followers&style=social" alt="Followers" />
-  <a href="https://github.com/kaelninehq"><img src="https://img.shields.io/badge/GitHub-@kaelninehq-f472b6?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/kaelninehq"><img src="https://img.shields.io/badge/GitHub-@kaelninehq-6885d7?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<sub>If any of my repos helps you, drop a star — it means a lot.</sub>
+<sub>Thanks for taking a look — reach out if you want to collaborate on something small.</sub>
